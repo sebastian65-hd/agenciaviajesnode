@@ -1,0 +1,32 @@
+extends ./layout/index
+
+block slider 
+    .slider 
+        h1 Rio de janeiro 
+        em aventura
+
+block contenido
+    main.container.mt-5 
+        h2.text-center.mb-5 Sobre Nosotros 
+        .row.mb-5 
+            .col-md-6 
+                p Donec tempor malesuada ligula in pharetra. Integer lobortis tincidunt pellentesque. Fusce bibendum semper lectus, commodo ultricies urna consectetur id. Donec in elit malesuada libero fringilla feugiat. Vestibulum vitae libero luctus, commodo sapien vel, semper ex. Vestibulum commodo nec est sed aliquam.
+                p Proin ultricies purus quis est placerat, et faucibus neque placerat. Aliquam sodales odio tellus, in imperdiet lacus condimentum in. Morbi a dignissim orci. Quisque id risus nibh. Ut sit amet tortor lacus. Pellentesque volutpat, turpis at euismod finibus, augue odio ornare risus, 
+            .col-md-6 
+                img(src="/img/inicio_nosotros.jpg", alt="imagen nosotros", class="img-fluid")
+        
+        include ./layout/bloque_viajes
+
+    .descuento 
+        .container 
+            .row 
+                .col-md-6 
+                    .contenido 
+                        h3 5% de Descuento 
+                        p.titulo Viaje a Canada 
+                        p.fecha 20 de Septiembre de 2026 - 20 de Octubre de 2026
+                        p.precio $1,000 USD 
+    
+    .container 
+        h2.mt-5.text-center Testimoniales
+        include ./layout/bloque_Testimoniales
